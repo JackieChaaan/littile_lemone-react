@@ -1,38 +1,31 @@
-.App {
-  text-align: center;
+:root {
+  --primary-green: #495E57;
+  --primary-yellow: #F4CE14;
+  --secondary-peach: #EE9972;
+  --light-gray: #EDEFEE;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+body { font-family: 'Karla', sans-serif; margin: 0; color: #333; }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
+/* Navbar */
+nav { display: flex; justify-content: space-between; align-items: center; padding: 10px 10%; background: white; }
+nav ul { display: flex; list-style: none; gap: 20px; font-weight: bold; }
+.logo { height: 40px; }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
+/* Hero Section */
+.hero { background-color: var(--primary-green); color: white; display: flex; padding: 40px 10%; justify-content: space-between; align-items: center; }
+.hero-content h1 { color: var(--primary-yellow); font-size: 3rem; margin: 0; }
+.hero-content h2 { font-size: 2rem; margin-top: -10px; }
+.hero-content p { max-width: 400px; font-size: 1.1rem; }
+.hero-image img { width: 350px; border-radius: 16px; }
+.reserve-btn { background: var(--primary-yellow); border: none; padding: 12px 24px; border-radius: 10px; font-weight: bold; cursor: pointer; }
 
-.App-link {
-  color: #61dafb;
-}
+/* Booking Form */
+.booking-section { padding: 50px 10%; text-align: center; }
+form { background: var(--light-gray); padding: 30px; border-radius: 16px; display: grid; max-width: 500px; margin: 0 auto; gap: 15px; text-align: left; }
+form label { font-weight: bold; }
+form input, form select { padding: 12px; border-radius: 8px; border: 1px solid #ccc; }
+.submit-btn { background: var(--primary-yellow); border: none; padding: 15px; font-weight: bold; border-radius: 8px; cursor: pointer; font-size: 1rem; }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+/* Footer */
+footer { background: #333; color: white; padding: 30px 10%; text-align: center; }
